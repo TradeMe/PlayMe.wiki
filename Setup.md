@@ -1,6 +1,6 @@
 What you'll need:
 * [Mongo DB](http://www.mongodb.org/downloads)
-* Windows Server 2008+
+* Windows Server 2008+ (Windows 7 works ok, but limited number of concurrent TCP connections allowed)
 * A premium Spotify subscription
 * Visual Studio 2012 (for developers)
 * [Weyland](https://github.com/BlueSpire/Weyland) (Durandal's build optimizer, for developers to rebuild main-built.js)
