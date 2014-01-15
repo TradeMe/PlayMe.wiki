@@ -24,7 +24,7 @@ To set up the Play Me website, assuming the site is bound to localhost
 * Expand the PlayMe website and select the Services directory. Double click Authentication. Enable 'Anonymous Authentication', disable the rest.
 
 ### Play Me server
-Kicking off the server process is as easy as double clicking Server\PlayMe.Server.exe, however we want to set up some config settings in Server\PlayMe.Server.exe.config first.
+Kicking off the server process is as easy as executing Server\PlayMe.Server.exe as an admin, however we want to set up some config settings in Server\PlayMe.Server.exe.config first.
 * Set Spotify.UserName to the username of your premium Spotify account
 * Set Spotify.Password to the password of that account
 * Set Domain to your company's Windows domain (used for Windows Authentication)
