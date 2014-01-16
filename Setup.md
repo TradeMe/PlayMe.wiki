@@ -27,6 +27,7 @@ To set up the Play Me website, assuming the site is bound to localhost
 Kicking off the server process is as easy as executing Server\PlayMe.Server.exe as an admin, however we want to set up some config settings in Server\PlayMe.Server.exe.config first.
 * Set Spotify.UserName to the username of your premium Spotify account
 * Set Spotify.Password to the password of that account
+* Add your own username to the AdminUsers key, eg `<add key="AdminUsers" value="MY-PC\myusername" />`
 * Set Domain to your company's Windows domain (used for Windows Authentication)
 
 That's it. You should be all set to start PlayMe.Server.exe, maybe restart iis, and start queuing songs. If there are some errors appearing in the Server console window, first thing to check is the WCF urls in Server\PlayMe.Server.exe.config and Web\web.config.
