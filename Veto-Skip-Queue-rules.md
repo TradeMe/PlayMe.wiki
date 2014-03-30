@@ -26,7 +26,7 @@ Cannot queue a track from a music provider (spotify/soundcloud) that is not curr
 Cannot queue a track that has been played in the last X hours.
 
 **LimitNumberOfTracksQueuedByUserQueueRule**<br/>
-Cannot queue more than 5 tracks at a time.
+A single user cannot have more than X tracks queued at a time.
 
 ***
 
