@@ -30,6 +30,7 @@ A single user cannot have more than X tracks queued at a time.
 
 ***
 
+Using the default settings, vetoes would work like this:
 <table>
 <thead><tr><th><div>Rule</div></th><th><div>Number of vetoes required</div></th></tr></thead>
 <tbody>
