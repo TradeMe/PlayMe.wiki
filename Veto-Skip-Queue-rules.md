@@ -8,7 +8,7 @@ Cannot veto a track if you have already reached your daily veto limit.
 Autoplay-chosen tracks only require 2 vetoes to skip.
 
 **DefaultSkipRule**<br/>
-The number of vetoes required = the greater of the number of likes or 3.
+The number of vetoes required = the greater of the number of likes or the VetoCount config seting.
 
 **OutOfHoursSkipRule**<br/>
 Tracks between 6pm and 8am only require 1 veto to skip.
