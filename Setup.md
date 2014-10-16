@@ -3,7 +3,7 @@ What you'll need:
 * Windows Server 2008+ (Windows 7 works ok, but limited number of concurrent TCP connections allowed)
 * A premium Spotify subscription
 * Visual Studio 2012 (for developers)
-* [Weyland](https://github.com/BlueSpire/Weyland) (Durandal's build optimizer, for developers to rebuild main-built.js)
+* [Weyland](https://github.com/BlueSpire/Weyland) (Durandal's build optimizer, for developers to rebuild main-built.js) -- now deprecated, to be replaced with Gulp.
 
 There are 3 main components that need to be running for Play Me to do its thing: Mongo, PlayMe.Server.exe and the Play Me website. 
 
