@@ -22,6 +22,7 @@ To set up the Play Me website, assuming the site is bound to localhost
 * Leave Host Name empty
 * Select the PlayMe website and double click Authentication. Enable 'Basic Authentication' and 'Windows Authentication', disable the rest.
 * Expand the PlayMe website and select the Services directory. Double click Authentication. Enable 'Anonymous Authentication', disable the rest.
+* Try visiting the website in a browser. If you encounter an error to do with insufficient permissions trying to read the web.config, you'll need to give the machine's IIS_IUSRS account READ permission for the Web folder.
 
 ### Play Me server
 Kicking off the server process is as easy as executing Server\PlayMe.Server.exe **as an admin**, however we want to set up some config settings in Server\PlayMe.Server.exe.config first.
